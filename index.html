@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sprawdź</title>
+    <script>
+        function sprawdz() {
+            let liczba = document.getElementById("num").value;
+            let liczbadwa = document.getElementById("numdwa").value;
+            let wynik = liczba * liczbadwa;
+            document.getElementById("iloczyn").innerHTML = "Wynik: " + wynik;
+        }
+    </script>
+</head>
+<body>
+    <input type="number" id="num">
+    <input type="number" id="numdwa">
+    <input type="submit" value="Kliknij" onclick="sprawdz()">
+    <div id="iloczyn"></div>
+</body>     
+</html>
